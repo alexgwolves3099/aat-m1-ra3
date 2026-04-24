@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sueldo Liquido</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body>
+    <header class="container-fluid mt-4">
+        <section class="row">
+            <section class="col">
+                <img src="imagenes/intecap_logo.png" alt="" width="150px">
+            </section>
+            <section class="col text-end">
+                <a href="https://www.facebook.com/intecapoficial" target="_blank"><img src="imagenes/logofacebook.jpg"
+                        alt="" width="45px" height="45px"></a>
+                <a href="https://x.com/intecapoficial" target="_blank"><img src="imagenes/logox.png" alt="" width="45px"
+                        height="45px"></a>
+                <a href="https://instagram.com/intecapoficial" target="_blank"><img src="imagenes/logoinstagram.png"
+                        alt="" width="45px" height="45px"></a>
+                <a href="https://www.youtube.com/user/intecapguate" target="_blank"><img src="imagenes/youtube_logo.png"
+                        alt="" width="45px" height="45px"></a>
+                <a href="https://gt.linkedin.com/school/intecapoficial/" target="_blank"><img
+                        src="imagenes/linkedin_logo.png" alt="" width="45px" height="45px"></a>
+            </section>
+        </section>
+
+        <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom border-top my-3">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link px-4 fw-bold" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-4 fw-bold" href="empleados.html">Empleados</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-4 fw-bold" href="sueldo-liquido.html">Sueldo Líquido</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link px-4 fw-bold" href="indemnizacion.html">Indemnización</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+
+        <div class="container-fluid my-5">
+            <div class="row align-items-stretch">
+                <div class="col-md-5 border p-4">
+                    <h3 class="text-center mb-4">Ingresos</h3>
+                    <div class="mb-3">
+                        <label class="form-label">Salario</label>
+                        <input type="number" id="salario" class="form-control" placeholder="0.00">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Bonificación</label>
+                        <input type="number" id="bonificacion" class="form-control" placeholder="0.00">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Comisiones</label>
+                        <input type="number" id="comisiones" class="form-control" placeholder="0.00">
+                    </div>
+                    <div class="mt-4 p-3 bg-info bg-opacity-10 border border-info rounded">
+                        <strong>Total ganado: </strong>
+                        <span id="resTotalGanado">Q. 0.00</span>
+                    </div>
+                </div>
+
+                <div class="col-md-5 border p-4 ms-md-auto">
+                    <h3 class="text-center mb-4">Egresos</h3>
+                    <div class="mb-3">
+                        <label class="form-label">Ahorro</label>
+                        <input type="number" id="ahorro" class="form-control" placeholder="0.00">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Préstamos / Otros descuentos</label>
+                        <input type="number" id="prestamos" class="form-control" placeholder="0.00">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">IGSS (4.83%)</label>
+                        <input type="text" id="resIgssInput" class="form-control bg-light" readonly
+                            placeholder="Calculado">
+                    </div>
+                    <div class="mt-4 p-3 bg-info bg-opacity-10 border border-info rounded">
+                        <strong>Total descuentos: </strong>
+                        <span id="resTotalDescuentos">Q. 0.00</span>
+                    </div>
+                </div>
+                <div class="col-md-2 d-flex align-items-start justify-content-center py-4">
+                    <img src="imagenes/intecap53anios_logo.png" alt="53 años INTECAP" class="img-fluid" width="300px"
+                        height="300px">
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <div class="col-md-10 text-center">
+                    <button id="btnCalcular" class="btn btn-primary btn-lg w-100 mb-3">Obtener sueldo líquido</button>
+                    <div class="p-4 border border-primary rounded bg-primary bg-opacity-10">
+                        <h2 class="h4">Sueldo Líquido a Recibir:</h2>
+                        <h1 class="display-5 fw-bold text-primary" id="resSueldoLiquido">Q. 0.00</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="js/sueldo-liquido.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+</body>
+
+</html>
